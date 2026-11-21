@@ -1,2 +1,31 @@
-From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
+﻿From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
+#Green River
+51;52;sea;1629;4519;2781;4527;2772;
+39;38;river_large;2007;4694;2778;-1;-1;
+103;109;river_large;1995;-1;-1;-1;-1;
+119;26;river_large;2017;-1;-1;-1;-1;
+989;977;river_large;2024;4955;2562;-1;-1;
+1206;1195;river_large;2022;-1;-1;-1;-1;
+1206;1199;river_large;2029;-1;-1;-1;-1;
+#White River
+1760;1777;river_large;2053;-1;-1;-1;-1;
+264;1982;river_large;2049;-1;-1;-1;-1;
+256;1942;river_large;2045;-1;-1;-1;-1;
+1843;1855;river_large;2038;-1;-1;-1;-1;
+1843;277;river_large;2040;5042;2712;-1;-1;
+#Iep River
+647;630;river_large;2000;-1;-1;-1;-1;
+637;638;river_large;1994;-1;-1;-1;-1;
+#Duc River
+856;863;river_large;2005;-1;-1;-1;-1;
+#Fredda River
+731;722;river_large;2059;-1;-1;-1;-1;
+720;733;river_large;2061;-1;-1;-1;-1;
+714;725;river_large;2060;-1;-1;-1;-1;
+1393;1461;river_large;2065;-1;-1;-1;-1;
+1455;1494;river_large;2072;-1;-1;-1;-1;
+1427;1533;river_large;2078;4324;2168;-1;-1;
+#Estaporta
+1300;1241;sea;2112;3799;1931;3789;1944;
 -1;-1;;-1;-1;-1;-1;-1;
+

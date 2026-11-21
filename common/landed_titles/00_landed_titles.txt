@@ -169,6 +169,7 @@ h_Hiria = {
                 color = { 216 79 144 }
 
                 capital = c_Reussia_2_3
+                market_capital = b_Reussia_2_1_4
 
                 c_Reussia_2_1 = {
                     color = { 146 123 134 }
@@ -295,6 +296,7 @@ h_Hiria = {
                 color = { 211 98 152 }
 
                 capital = c_Reussia_1_2
+                market_capital = b_Reussia_1_4_3
 
                 c_Reussia_1_4 = {
                     color = { 211 98 152 }
@@ -3294,6 +3296,7 @@ h_Hiria = {
                 color = { 224 237 116 }
 
                 capital = c_Dulhecht_5_3
+                market_capital = b_Dulhecht_5_2_3
 
                 c_Dulhecht_5_2 = {
                     color = { 226 240 88 }
@@ -3597,6 +3600,7 @@ h_Hiria = {
                 color = { 203 103 132 }
 
                 capital = c_Sud_3_3
+                market_capital = b_Sud_3_5_3
 
                 c_Sud_3_4 = {
                     color = { 189 87 116 }
@@ -5031,6 +5035,7 @@ h_Hiria = {
                 color = { 145 110 110 }
 
                 capital = c_Gollowyn_1_2
+                market_capital = b_Gollowyn_1_4_2
 
                 c_Gollowyn_1_4 = {
                     color = { 155 119 119 }
@@ -7094,6 +7099,7 @@ h_Hiria = {
                 color = { 194 164 164 }
 
                 capital = c_Middlesept_3_3
+                market_capital = b_Middlesept_3_2_2
 
                 c_Middlesept_3_2 = {
                     color = { 210 183 183 }
@@ -7390,6 +7396,7 @@ h_Hiria = {
                 color = { 203 203 203 }
 
                 capital = c_Imperial_Preserve_2_3
+                market_capital = b_Imperial_Preserve_2_5_3
 
                 c_Imperial_Preserve_2_5 = {
                     color = { 190 186 186 }
@@ -7632,6 +7639,7 @@ h_Hiria = {
                 color = { 155 198 123 }
 
                 capital = c_Alben_2_3
+                market_capital = b_Alben_2_2_2
 
                 c_Alben_2_2 = {
                     color = { 155 198 123 }

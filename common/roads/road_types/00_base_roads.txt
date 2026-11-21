@@ -1,12 +1,514 @@
-﻿test_road_0 = {
-	tier = 1
+﻿#Central Hiria
+city_stans_road = {
+	tier = 3
 	provinces = {
 		1
 		19
 		91
 		93
+		94
 		147
 		148
 	}
 }
+
+city_northbank_road = {
+	tier = 3
+	provinces = {
+		1 21 25
+	}
+}
+city_hosin_road = {
+	tier = 3
+	provinces = {
+		1
+		21
+		25
+		26
+		196
+		96
+		118
+	}
+}
+
+city_longbruen_road = {
+	tier = 3
+	provinces = {
+		1
+		22
+		34
+		35
+		32
+		144
+	}
+}
+
+stans_longbruen_road = {
+	tier = 3
+	provinces = {
+		148 
+		146 
+		144
+	}
+}
+
+hosin_longbruen_road = {
+	tier = 3
+	provinces = {
+		118
+		121
+		133
+		136
+		140
+		142
+		144
+	}
+}
+
+lerthai_alpharel_road = {
+	tier = 2
+	provinces = {
+		148 147 94 104 105 103 109
+	}
+}
+
+city_alpharel_road = {
+	tier = 2
+	provinces = {
+		1 23 24 106 103 109
+	}
+}
+
+alpharel_yorgen_road = {
+	tier = 2
+	provinces = {
+		109 103 106 24 25 26 196 96 118
+	}
+}
+
+lerthai_kourssen_road = {
+	tier = 2 
+	provinces = {
+		148 147 94 149 113 164
+	}
+}
+lerthai_zeemouth_road = {
+	tier = 2 
+	provinces = {
+		148 150 154 171
+	}
+}
+zeemouth_gaywijk_road = {
+	tier = 2 
+	provinces = {
+		171 177 180 181 176 182 340 339 487 701 75 74
+	}
+}
+kourssen_havenfort_road = {
+	tier = 2 
+	provinces = {
+		164 163 38 42 43 72 71
+	}
+}
+
+newtide_shornburg_road = {
+	tier = 2 
+	provinces = {
+		144 142 143 168 170 218 221
+	}
+}
+
+yorgen_lunamire = {
+	tier = 2 
+	provinces = {
+		118 96 196 197 207
+	}
+}
+
+alpharel_lunamire = {
+	tier = 2 
+	provinces = {
+		109 108 124 126 119 26 197 207
+	}
+}
+
+northbank_lunamire = {
+	tier = 0 
+	provinces = {
+		25 26 197 207
+	}
+}
+
+
+#N.Hiria
+heissburg_zeemouth_road = {
+	tier = 2 
+	provinces = {
+		343 182 176 181 180 177 171
+	}
+}
+
+heissburg_gaywijk_road = {
+	tier = 2 
+	provinces = {
+		343 340 339 487 701 75 74
+	}
+}
+
+grasse_wollen_road = {
+	tier = 2 
+	provinces = {
+		542 544 543 503 504 501 499
+	}
+}
+
+wollen_erde_road = {
+	tier = 2 
+	provinces = {
+		499 498 502 496 495 489 488
+	}
+}
+
+erde_blaufeld_road = {
+	tier = 2 
+	provinces = {
+		488 518 517 526
+	}
+}
+
+blaufeld_glasenbach_road = {
+	tier = 2 
+	provinces = {
+		526 530 512
+	}
+}
+
+glasenbach_gaywijk_road = {
+	tier = 2 
+	provinces = {
+		512 485 487 701 75 74
+	}
+}
+
+glasenbach_kaufmann_road = {
+	tier = 2 
+	provinces = {
+		512 519 520 695 697 698 699 691 640 637
+	}
+}
+
+glasenbach_wahenhafen_road = {
+	tier = 2 
+	provinces = {
+		512 519 520 695 697 698 699 691 690 561 562 582 581
+	}
+}
+
+hochstadt_dreckendorf_road = {
+	tier = 2 
+	provinces = {
+		360 368 395
+	}
+}
+
+hochsdadt_bogenheim_road = {
+	tier = 2 
+	provinces = {
+		360 361 365
+	}
+}
+
+bogenheim_dreckendorf_road = {
+	tier = 2 
+	provinces = {
+		365 362 359 395
+	}
+}
+
+dreckendorf_wollen_road = {
+	tier = 2 
+	provinces = {
+		395 394 392 9 497 502 498 499
+	}
+}
+
+hochsdadt_heissburg_road = {
+	tier = 2 
+	provinces = {
+		360 354 350 348 460 97 176 182 343
+	}
+}
+
+shornburg_haardorf_road = {
+	tier = 2 
+	provinces = {
+		221 419 418
+	}
+}
+
+haardorf_zehnheim_road = {
+	tier = 2 
+	provinces = {
+		418 419 420 421 466
+	}
+}
+zenheim_heissburg_road = {
+	tier = 2 
+	provinces = {
+		466 468 465 176 182 343
+	}
+}
+
+haardorf_neugeboren_road = {
+	tier = 2 
+	provinces = {
+		418 417 452 427 436
+	}
+}
+
+haardorf_achbruken_road = {
+	tier = 2 
+	provinces = {
+		418 419 414 413 411 408 448
+	}
+}
+
+neugeboren_furstinwald_road = {
+	tier = 2 
+	provinces = {
+		436 435 443 444 445 433
+	}
+}
+
+furstinwald_konighausen_road = {
+	tier = 2 
+	provinces = {
+		433 445 444 443 423 404
+	}
+}
+
+furstinwald_dreckendorf_road = {
+	tier = 2 
+	provinces = {
+		433 432 431 376 377 387 389 394 395
+	}
+}
+
+# neugeboren_konighausen_road = {
+# 	tier = 2 
+# 	provinces = {
+		
+# 	}
+# }
+
+achbruken_konighausen_road = {
+	tier = 2 
+	provinces = {
+		404 400 447 449 448
+	}
+}
+
+achbruken_noworod_road = {
+	tier = 2 
+	provinces = {
+		449 449 447 399 1773 1776 1775 1777
+	}
+}
+
+
+#Concordia
+red_tower_manse_road = {
+	tier = 2
+	provinces = {
+		48
+		49
+		67
+		66
+	}
+}
+red_tower_gaywijk_road = {
+	tier = 2
+	provinces = {
+		48
+		88
+		89
+		90
+		77
+		76
+		74
+	}
+}
+manse_liberfort_road = {
+	tier = 2
+	provinces = {
+		66 51 52 53 58 59 63
+	}
+}
+
+manse_havenfort_road = {
+	tier = 2
+	provinces = {
+		66 67 49 46 68 72 71
+	}
+}
+
+red_tower_havenfort_road = {
+	tier = 2
+	provinces = {
+		48 46 46 68 72 71
+	}
+}
+
+havenfort_alpharel_road = {
+	tier = 2
+	provinces = {
+		71 72 43 42 38 115 114 100 105 103 109
+	}
+}
+havenfort_gaywijk_road = {
+	tier = 2
+	provinces = {
+		71 70 700 706 77 76 74
+	}
+}
+
+liberfort_scorbec_road = {
+	tier = 2
+	provinces = {
+		63 64 41 40 39 909
+	}
+}
+
+scorbec_alpharel_road = {
+	tier = 2
+	provinces = {
+		909 39 127 128 130 107 109
+	}
+}
+#lowlands
+goudsbloem_buitenmaar_road = {
+	tier = 1
+	provinces = {
+		615
+		617
+		610
+		619
+		631
+		642
+	}
+}
+
+dulwijk_buitenmaar_road = {
+	tier = 1
+	provinces = {
+		642
+		630
+		647
+		648
+	}
+	
+}
+kaufmann_volgenloo_road = {
+	tier = 2
+	provinces = {
+		637 638 682 681 673
+	}
+}
+botenstad_volgenloo_road = {
+	tier = 2
+	provinces = {
+		662 664 675 672 673
+	}
+}
+faamond_botenstad_road = {
+	tier = 2
+	provinces = {
+		648 646 649 650 664 662
+	}
+}
+botenstard_kaufmann_road = {
+	tier = 2
+	provinces = {
+		662 663 677 682 638 637
+	}
+}
+kaufmann_wagenhafen_road = {
+	tier = 2
+	provinces = {
+		637 639 690 561 562 582 581
+	}
+}
+
+wagenhafen_dulwijk_road = {
+	tier = 2
+	provinces = {
+		581 636 634 632 630 642
+	}
+}
+
+faamond_loodrecht_road = {
+	tier = 2
+	provinces = {
+		648 647 644 652
+	}
+}
+botenstad_loodrecht_road ={
+	tier = 2
+	provinces = {
+		662 663 659 652
+	}
+}
+
+eder_grasse_road = {
+	tier = 2
+	provinces = {
+		532 10 536 538 542
+	}
+}
+
+eder_zilvensstad_road = {
+	tier = 2
+	provinces = {
+		532 535 573 609 604 593
+	}
+}
+
+eder_ostermeer_road = {
+	tier = 2
+	provinces = {
+		532 10 536 538 567 570 569
+	}
+	
+}
+
+ostermeer_oudwijk_road = {
+	tier = 2
+	provinces = {
+		569 597 598 595 589
+	}
+}
+
+oitstaan_zilvenstad_road = {
+	tier = 2
+	provinces = {
+		615 625 624 628 629 583 600 593
+	}
+}
+
+zlivenstad_oudwijk_road = {
+	tier = 2
+	provinces = {
+		593 604 603 586 595 589
+	}
+}
+
+ouldwijk_wahenhafen_road = {
+	tier = 2
+	provinces = {
+		589 587 579 581
+	}
+}
+
+
+
 

@@ -1,10 +1,140 @@
-﻿test_road_2 = {
+﻿faamond_to_eder_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		532
+		2130
+		2137
+		2138
+		2139
+		2140
+		2143
+		2144
+		2145
+		2141
+		2132
+		648
+	}
+}
+
+dulwijk_to_eder_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		532
+		2130
+		2137
+		2138
+		2139
+		2140
+		2143
+		2144
+		2145
+		2141
+		2132
+		642
+	}
+}
+
+kaufmann_to_faamond_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		637
+		1994
+		1996
+		1997
+		1998
+		1999
+		2000
+		2132
+		648
+	}
+}
+
+# eder_sea_road = {
+# 	tier = 1
+# 	spline_asset_id = 1
+# 	provinces = {
+# 		532
+# 		2130
+# 		2137
+# 		2138
+# 		2139
+# 		2140
+# 		2143
+# 		2144
+# 		2145
+# 		2141
+# 		2132
+# 	}
+		
+# }
+
+west_gaywijk_kaufmann_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		637
+		1994
+		1993
+		1660
+		74
+	}
+}
+
+faamond_manse_sea_road = {
 	tier = 1
 	spline_asset_id = 1
 	provinces = {
 		648
 		2132
 		2141
+		2142
+		2136
+		2135
+		2134
+		2133
+		1137
+		1629
+		66
+	}
+}
+
+manse_liberfort_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		66
+		1629
+		2010
+		2009
+		63
+	}
+}
+
+draakwijk_faamond_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		16
+		2131
+		2136
+		2142
+		2141
+		2132
+		648
+	}
+}
+draakwijk_eder_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		16
+		2131
+		2136
+		2142
+		2172
 		2145
 		2144
 		2143
@@ -16,3 +146,42 @@
 		532
 	}
 }
+
+alpharel_liberfort_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		109
+		1995
+		2001
+		2007
+		2011
+		2009
+		63
+	}
+}
+
+northbank_alpharel_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		25 1307 1995 109
+	}
+}
+
+lambert_northbank_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		976 2023 2021 2020 2019 2018 2017 1307 25
+	}
+}
+
+loubois_lambert_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		1193 2028 2027 2026 2025 2024 2023 976
+	}
+}
+

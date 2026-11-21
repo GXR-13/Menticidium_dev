@@ -2172,6 +2172,7 @@ default_coastal_sea=coastal_sea
 ##WATER BODY
 ##IMPASSABLE
 ##IMPASSABLE
+##WATER BODY
 ##IMPASSABLE
 ##IMPASSABLE
 ##IMPASSABLE
@@ -2302,4 +2303,4 @@ default_coastal_sea=coastal_sea
 ##IMPASSABLE
 ##IMPASSABLE
 ##IMPASSABLE
-##IMPASSABLE
+##WATER BODY
