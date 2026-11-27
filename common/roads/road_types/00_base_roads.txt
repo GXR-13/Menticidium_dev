@@ -259,6 +259,13 @@ zenheim_heissburg_road = {
 	}
 }
 
+zenheim_glasenbach_road = {
+	tier = 2 
+	provinces = {
+		466 468 465 176 182 340 339 487 485 512
+	}
+}
+
 haardorf_neugeboren_road = {
 	tier = 2 
 	provinces = {
@@ -287,12 +294,12 @@ furstinwald_konighausen_road = {
 	}
 }
 
-furstinwald_dreckendorf_road = {
-	tier = 2 
-	provinces = {
-		433 432 431 376 377 387 389 394 395
-	}
-}
+# furstinwald_dreckendorf_road = {
+# 	tier = 2 
+# 	provinces = {
+# 		433 432 431 376 377 387 389 394 395
+# 	}
+# }
 
 # neugeboren_konighausen_road = {
 # 	tier = 2 
@@ -314,6 +321,84 @@ achbruken_noworod_road = {
 		449 449 447 399 1773 1776 1775 1777
 	}
 }
+
+shornburg_neuhafen_road = {
+	tier = 2 
+	provinces = {
+		221 222 228 230 233 234 241 242 263
+	}
+}
+
+neuhafen_weisslafe_road = {
+	tier = 2 
+	provinces = {
+		263 266 261 252 249 250 236
+	}
+}
+
+weisslaf_whitefort_road = {
+	tier = 2 
+	provinces = {
+		236 237 257 258 259 260 195
+	}
+}
+
+neuhafen_whitefort_road = {
+	tier = 2 
+	provinces = {
+		263 266 261 252 255 253 247 256 258 259 260 195
+	}
+}
+
+whitefort_brechengarten_road = {
+	tier = 2 
+	provinces = {
+		195 202 275 277 278
+	}
+}
+
+brechengarten_offnung_road = {
+	tier = 2 
+	provinces = {
+		278 284 292 293 304 316 317 318 320
+	}
+}
+
+brechengarten_newritte_road = {
+	tier = 2 
+	provinces = {
+		278 279 286
+	}
+}
+
+newritte_lambert_road = {
+	tier = 2 
+	provinces = {
+		286 283 271 267 976
+	}
+}
+
+newritte_le_cour_road = {
+	tier = 2 
+	provinces = {
+		286 283 271 298 299
+	}
+}
+
+lecour_ageville_road = {
+	tier = 2 
+	provinces = {
+		299 315 330
+	}
+}
+
+ageville_offnung_road = {
+	tier = 2 
+	provinces = {
+		330 331 329 327 326 323 320
+	}
+}
+
 
 
 #Concordia
@@ -509,6 +594,821 @@ ouldwijk_wahenhafen_road = {
 	}
 }
 
+#South
+draakwijk_rigleann_road = {
+	tier = 1
+	provinces = {
+		16 779 789 790 800 796 797
+	}
+}
+
+draakwijk_ba_gaineamh_road = {
+	tier = 1
+	provinces = {
+		16 779 789 790 832 831 830 818
+	}
+}
+
+draakwijk_laochdun_road = {
+	tier = 1
+	provinces = {
+		16 779 789 790 832 831 849 851 823 824 825 812
+	}
+}
+
+laochdun_slidor_road = {
+	tier = 1
+	provinces = {
+		812 825 824 823 819 816 815 805
+	}
+}
+
+slidor_trecrenaux_road = {
+	tier = 1
+	provinces = {
+		805 815 816 819 814 740 745 743
+	}
+}
+
+conflans_draigisligh_road = {
+	tier = 1
+	provinces = {
+		1038 1036 847
+	}
+}
+
+draigisligh_rigleann_road = {
+	tier = 1
+	provinces = {
+		847 846 842 841 853 852 851 848 796 797
+	}
+}
+
+draigisligh_ba_gaineamh_road = {
+	tier = 1
+	provinces = {
+		847 846 842 841 853 852 851 849 831 830 818
+	}
+}
+
+esker_gate_scorbec_road = {
+	tier = 2
+	provinces = {
+		5 904 906 907 921 932 933 935 937 909
+	}
+}
+bounux_alpharel_road = {
+	tier = 2
+	provinces = {
+		941 186 187 188 119 126 124 108 109
+	}
+}
+
+scorbec_solechene_road = {
+	tier = 2
+	provinces = {
+		909 937 935 918 919 969 963 960 959
+	}
+}
+
+scorbec_maldier_road = {
+	tier = 2
+	provinces = {
+		909 937 935 929 927 869 896
+	}
+}
+
+moniege_solechene_road = {
+	tier = 2
+	provinces = {
+		870 914 964 963 960 959
+	}
+}
+
+moniege_maldier_road = {
+	tier = 2
+	provinces = {
+		870 871 897 899 896
+	}
+}
+
+eims_maldier_road = {
+	tier = 2
+	provinces = {
+		882 893 895 896
+	}
+}
+
+eims_esker_gate_road = {
+	tier = 2
+	provinces = {
+		882 879 880 904 5
+	}
+}
+
+solechene_egalicourt_road = {
+	tier = 2
+	provinces = {
+		959 951 1000 1002 995
+	}
+}
+
+solechene_donphin_road = {
+	tier = 2
+	provinces = {
+		959 960 963 965 956
+	}
+}
+
+donphin_alpharel_road = {
+	tier = 2
+	provinces = {
+		956 954 125 124 108 109
+	}
+}
+
+egalicourt_bounux_road = {
+	tier = 2
+	provinces = {
+		995 981 942 941
+	}
+}
+
+egalicourt_lazureux_road = {
+	tier = 2
+	provinces = {
+		995 996 991 990 987 983
+	}
+}
+
+egalicourt_lambert_road = {
+	tier = 2
+	provinces = {
+		995 996 991 990 988 989 977 976
+	}
+}
+
+lazureux_loubois_road = {
+	tier = 2
+	provinces = {
+		983 982 1191 1193
+	}
+}
+
+egalicourt_couronne_road = {
+	tier = 2
+	provinces = {
+		995 996 997 998 1124 1125
+	}
+}
+
+couronne_villemar_road = {
+	tier = 2
+	provinces = {
+		1125 1127 1130 1134
+	}
+}
+
+villemar_villelanne_road = {
+	tier = 2
+	provinces = {
+		1134 1144 1161
+	}
+}
+
+lazureux_beziers_road = {
+	tier = 2
+	provinces = {
+		983 982 1140 1141 1179
+	}
+}
+
+beziers_couronne_road = {
+	tier = 2
+	provinces = {
+		1179 1177 1133 1131 1124 1125
+	}
+}
+
+villelanne_moulin_road = {
+	tier = 2
+	provinces = {
+		1161 1156 1154 1153 1057 1059
+	}
+}
+
+aiglebourg_moulin_road = {
+	tier = 2
+	provinces = {
+		1043 1044 1050 1052 1053 1063 1060 1059
+	}
+}
+
+aiglebourg_maldier_road = {
+	tier = 2
+	provinces = {
+		1043 1044 1050 1052 1053 1051 885 901 899 896
+	}
+}
+
+aiglebourg_conflans_road = {
+	tier = 2
+	provinces = {
+		1043 1044 1045 1041 1040 1037 1038
+	}
+}
+
+conflans_torsea_road = {
+	tier = 2
+	provinces = {
+		1038 1037 1040 864 866 854 12
+	}
+}
+
+conflans_palierboue_road = {
+	tier = 2
+	provinces = {
+		1038 1032 1028 1027 1017
+	}
+}
+
+palierboue_falaise_road = {
+	tier = 2
+	provinces = {
+		1017 1015 1013
+	}
+}
 
 
+#Far South
 
+palierboue_treceneaux_road = {
+	tier = 2
+	provinces = {
+		1017 1026 1024 1023 737 740 745 743
+	}
+}
+
+treceneaux_de_cel_road = {
+	tier = 2
+	provinces = {
+		743 749
+	}
+}
+
+treceneaux_cascata_road = {
+	tier = 2
+	provinces = {
+		743 748 728 1380 1409 1411 1458 1452
+	}
+}
+
+de_cel_libera_road = {
+	tier = 2
+	provinces = {
+		749 753 763 765 764
+	}
+}
+
+libera_aqueporta_road = {
+	tier = 2
+	provinces = {
+		764 760 770 771 733 732 731
+	}
+}
+
+aqueporta_lumina_road = {
+	tier = 2
+	provinces = {
+		731 722 718 709
+	}
+}
+
+de_cel_lumina_road = {
+	tier = 2
+	provinces = {
+		764 760 770 771 733 720 721 718 709
+	}
+}
+
+lumina_bestia_road = {
+	tier = 2
+	provinces = {
+		709 718 721 714 725 727 710 713
+	}
+}
+
+bestia_settepoli_road = {
+	tier = 2
+	provinces = {
+		713 1078 1077 1073 1071 1070
+	}
+}
+
+settepoli_regio_onda_road = {
+	tier = 2
+	provinces = {
+		1070 18
+	}
+}
+
+trelume_scelta_verde_road = {
+	tier = 2
+	provinces = {
+		1112 1102
+	}
+}
+
+scelta_verde_reggio_onda_road = {
+	tier = 2
+	provinces = {
+		1102 1098 1092 1091 1088 1067 18
+	}
+}
+
+scelta_verde_campo_gialla_road = {
+	tier = 2
+	provinces = {
+		1102 1103 1104 1105 1348 1347
+	}
+}
+
+campo_gialla_nessopoli_road = {
+	tier = 2
+	provinces = {
+		1347 1346 1345 1344 1247 1243
+	}
+}
+
+nessopoli_estaporta_road = {
+	tier = 2
+	provinces = {
+		1243 1242 1244 1299 1300
+	}
+}
+
+estaporta_riccaforce_road = {
+	tier = 2
+	provinces = {
+		1300 1303 1301 1298 1297 1284
+	}
+}
+
+riccaforce_gadia_road = {
+	tier = 2
+	provinces = {
+		1284 1283 1282 1278 1279 1281 1280
+	}
+}
+
+trelume_ventesta_road = {
+	tier = 2
+	provinces = {
+		1112 1113 1108 1334 1342 1341
+	}
+}
+
+ventesta_nuostro_road = {
+	tier = 2
+	provinces = {
+		1341 1349 1327 1325
+	}
+}
+
+nuostro_azzurro_road = {
+	tier = 2
+	provinces = {
+		1325 1321 1310 1313 1314 1289 1291 1292
+	}
+}
+
+azzurro_gadia_road = {
+	tier = 2
+	provinces = {
+		1292 1286 1282 1278 1279 1281 1280
+	}
+}
+
+nuostro_riccaforce_road = {
+	tier = 2
+	provinces = {
+		1325 1321 1310 1313 1298 1297 1284
+	}
+}
+
+fortefolle_acquobella_road = {
+	tier = 1
+	provinces = {
+		1393 1383 1382 1381 1097 1099
+	}
+	
+}
+
+fortefolle_bestia_road = {
+	tier = 1
+	provinces = {
+		1393 1394 723 724 725 727 710 713
+	}
+}
+
+acquobella_trecassa_road = {
+	tier = 2
+	provinces = {
+		1099 1100 1207 1208
+	}
+}
+
+trecassa_riannia_road = {
+	tier = 2
+	provinces = {
+		1208 1209 1210 1220
+	}
+}
+
+riannia_passagio_road = {
+	tier = 2
+	provinces = {
+		1220 1221 1239
+	}
+}
+
+passagio_ventesta_road = {
+	tier = 1
+	provinces = {
+		1239 1231 1225 1108 1334 1342 1341
+	}
+}
+
+acquobella_reggio_onda_road = {
+	tier = 1
+	provinces = {
+		1099 1097 1065 1086 1085 1087 1067 18
+	}
+}
+
+riannia_raldo_road = {
+	tier = 1
+	provinces = {
+		1220 1216 1213 1503 1502 1501
+	}
+}
+
+raldo_caporame_road = {
+	tier = 1
+	provinces = {
+		1501 1497 1494 1455
+	}
+}
+
+caporame_fortefolle_road = {
+	tier = 1
+	provinces = {
+		1455 1456 1459 1462 1461 1393
+	}
+}
+
+raldo_venere_road = {
+	tier = 1
+	provinces = {
+		1501 1502 1506 1522 1527 1525 1529 1531
+	}
+}
+
+venere_monaco_road = {
+	tier = 1
+	provinces = {
+		1531 1535 1534 1533
+	}
+}
+
+monaco_concordia_a_caldo_road = {
+	tier = 1
+	provinces = {
+		1533 1427 1424 1423 1421
+	}
+}
+
+monaco_tansole_road = {
+	tier = 1
+	provinces = {
+		1533 1427 1437 1443 1442 1441 1444 1445
+	}
+}
+
+tansole_balia_road = {
+	tier = 1
+	provinces = {
+		1445 1446 1448
+	}
+}
+
+balia_cascata_road = {
+	tier = 1
+	provinces = {
+		1448 1396 1452
+	}
+}
+
+cascata_forchetta_road = {
+	tier = 1
+	provinces = {
+		1452 1458 1492 1491 1488 1485
+	}
+}
+
+forchetta_morta_road = {
+	tier = 1
+	provinces = {
+		1485 1483 1472 1422
+	}
+}
+
+morta_concordia_a_caldo_road = {
+	tier = 1
+	provinces = {
+		1422 1418 1419 1421
+	}
+}
+
+
+#Dabigsia
+monaco_briesavvas_road = {
+	tier = 1
+	provinces = {
+		1533 1534 1514 1584
+	}
+}
+
+riannia_priezalkalns_road = {
+	tier = 1
+	provinces = {
+		1220 1216 1213 1373 1508 1509 1537 1546
+	}
+}
+
+priezalkalns_vienieki_road = {
+	tier = 1
+	provinces = {
+		1546 1563 1544 1582 1581
+	}
+}
+
+vienieki_ledusska_road = {
+	tier = 1
+	provinces = {
+		1581 1593 1596 1601 1604
+	}
+}
+
+ledusska_uzvara_road = {
+	tier = 1
+	provinces = {
+		1604 1618
+	}
+}
+
+ledusska_monaco_road = {
+	tier = 1
+	provinces = {
+		1604 1606 1605 1603 1516 1519 1520 1521 1532 1533
+	}
+}
+
+priezalkalns_atsevistava_road = {
+	tier = 1
+	provinces = {
+		1546 1537 1536 1538 1541 1556
+	}
+}
+
+atsevistava_jaudaleja_road = {
+	tier = 1
+	provinces = {
+		1556 1559 1561 1552
+	}
+}
+
+jaudaleja_trijzaplis_road = {
+	tier = 1
+	provinces = {
+		1552 1641 1639
+	}
+}
+
+trijzapils_zemkalves_road = {
+	tier = 1
+	provinces = {
+		1639 1656 1657 1655 1650
+	}
+}
+
+semkalves_starplieste_road = {
+	tier = 1
+	provinces = {
+		1650 1658 1645
+	}
+}
+
+starplieste_lielispils_road = {
+	tier = 1
+	provinces = {
+		1645 1649 1647 1648 1632 1633
+	}
+}
+
+lielispils_izglipils_road = {
+	tier = 1
+	provinces = {
+		1633 1634 1628 1625
+	}
+}
+
+izglipils_ledusska_road = {
+	tier = 1
+	provinces = {
+		1625 1627 1602 1604
+	}
+}
+
+#Dwilia
+noworod_nizszogrod_road = {
+	tier = 1
+	provinces = {
+		1777 1760 1758 1753
+	}
+}
+
+nizszogrod_pewnice_road = {
+	tier = 1
+	provinces = {
+		1753 1740 1750 1747 1746
+	}
+}
+
+pewnice_rypole_road = {
+	tier = 1
+	provinces = {
+		1746 1747 1743 1682 1680
+	}
+}
+
+rypole_trzeglaz_road = {
+	tier = 1
+	provinces = {
+		1680 1682 1684 1693 1694
+	}
+}
+
+pewnice_tysiamienie_road = {
+	tier = 1
+	provinces = {
+		1746 1741 1732
+	}
+}
+
+tysiamienie_majakraj_road = {
+	tier = 1
+	provinces = {
+		1732 1724 1723 1971 1969 1934
+	}
+}
+
+majakraj_elekow_road = {
+	tier = 1
+	provinces = {
+		1934 1951 1963 1964 1939 1954 1938
+	}
+}
+
+trzeglaz_rodyna_road = {
+	tier = 1
+	provinces = {
+		1694 1692 1670 1671
+	}
+}
+
+rypole_druhysinaa_road = {
+	tier = 1
+	provinces = {
+		1680 1675 1676 1821 1819 1815 1816 1817
+	}
+}
+
+druhysina_kamenmesto_road = {
+	tier = 1
+	provinces = {
+		1817 1818 1812 1813 1826 1807 1806
+	}
+}
+
+kamenmesto_draha_road = {
+	tier = 1
+	provinces = {
+		1806 1807 1826 1813 1811 1809 1810 1787 1786 1781 1784 
+	}
+}
+
+draha_zelenmisto_road = {
+	tier = 1
+	provinces = {
+		1784 1795 1789 1790 1791 1799 1798 1800
+	}
+}
+
+brechengarten_rodowo_road = {
+	tier = 1
+	provinces = {
+		278 277 1843
+	}
+}
+
+newhafen_jandawic_road = {
+	tier = 1
+	provinces = {
+		263 266 264 1982 1983
+	}
+}
+
+jandawic_elekow_road = {
+	tier = 1
+	provinces = {
+		1983 1978 1972 1938
+	}
+}
+
+jandawic_szefwic_road = {
+	tier = 1
+	provinces = {
+		1938 1954 1955 1956 1942 1941
+	}
+}
+
+szefwic_prawo_road = {
+	tier = 1
+	provinces = {
+		1941 1940 1932 1709 1715 1717 1714 1713
+	}
+}
+
+rodowo_prawo_road = {
+	tier = 1
+	provinces = {
+		1843 1855 1861 1863 1708 1711 1715 1717 1714 1713
+	}
+}
+
+rodowo_radogrod_road = {
+	tier = 1
+	provinces = {
+		1843 1855 1860 1858
+	}
+}
+
+radogrod_szefwic_road = {
+	tier = 1
+	provinces = {
+		1858 1851 1936 1941
+	}
+}
+
+szefwic_weisslafe_road = {
+	tier = 1
+	provinces = {
+		1941 1942 256 258 257 237 236
+	}
+}
+
+rodowo_roza_road = {
+	tier = 1
+	provinces = {
+		1843 1855 1861 1863 1856 1870 1869 1866
+	}
+}
+
+roza_okhvala_road = {
+	tier = 1
+	provinces = {
+		1866 1865 1898 1899 1900
+	}
+}
+
+okhvala_dobrojutro_road = {
+	tier = 1
+	provinces = {
+		1900 1881 1886
+	}
+}
+
+dobrojutro_veparhil_road = {
+	tier = 1
+	provinces = {
+		1886 1880 1873 1920 1915 1919 1914 1912
+	}
+}
+
+veparhil_crvengaj_road = {
+	tier = 1
+	provinces = {
+		1912 1914 1919 1915 1918 1922
+	}
+}

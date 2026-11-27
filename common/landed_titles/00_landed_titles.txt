@@ -5642,6 +5642,7 @@ h_Hiria = {
                 color = { 205 121 181 }
 
                 capital = c_Almaria_1_2
+                market_capital = b_Almaria_1_1_3
 
                 c_Almaria_1_1 = {
                     color = { 195 108 170 }
@@ -10958,6 +10959,7 @@ k_Senais_Lands = {
         color = { 76 158 130 }
 
         capital = c_Senais_Lands_2_2
+        market_capital = b_Senais_Lands_2_3_2
 
         c_Senais_Lands_2_3 = {
             color = { 70 148 121 }

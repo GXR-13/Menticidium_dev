@@ -1,4 +1,4 @@
-﻿faamond_to_eder_road = {
+﻿faamond_eder_road = {
 	tier = 1
 	spline_asset_id = 1
 	provinces = {
@@ -17,24 +17,45 @@
 	}
 }
 
-dulwijk_to_eder_road = {
+draakwijk_eder_sea_road = {
 	tier = 1
 	spline_asset_id = 1
 	provinces = {
-		532
-		2130
-		2137
-		2138
-		2139
-		2140
-		2143
-		2144
+		16
+		2131
+		2136
+		2142
+		2172
 		2145
-		2141
-		2132
-		642
+		2144
+		2143
+		2140
+		2139
+		2138
+		2137
+		2130
+		532
 	}
 }
+
+# # dulwijk_to_eder_road = {
+# # 	tier = 1
+# # 	spline_asset_id = 1
+# # 	provinces = {
+# # 		532
+# # 		2130
+# # 		2137
+# # 		2138
+# # 		2139
+# # 		2140
+# # 		2143
+# # 		2144
+# # 		2145
+# # 		2141
+# # 		2132
+# # 		642
+# # 	}
+# # }
 
 kaufmann_to_faamond_road = {
 	tier = 1
@@ -51,25 +72,6 @@ kaufmann_to_faamond_road = {
 		648
 	}
 }
-
-# eder_sea_road = {
-# 	tier = 1
-# 	spline_asset_id = 1
-# 	provinces = {
-# 		532
-# 		2130
-# 		2137
-# 		2138
-# 		2139
-# 		2140
-# 		2143
-# 		2144
-# 		2145
-# 		2141
-# 		2132
-# 	}
-		
-# }
 
 west_gaywijk_kaufmann_sea_road = {
 	tier = 1
@@ -113,6 +115,14 @@ manse_liberfort_sea_road = {
 	}
 }
 
+manse_eder_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		66 1629 1137 2133 2134 2135 2136 2142 2172 2145 2144 2143 2140 2139 2138 2137 2130 532
+	}
+}
+
 draakwijk_faamond_sea_road = {
 	tier = 1
 	spline_asset_id = 1
@@ -126,26 +136,7 @@ draakwijk_faamond_sea_road = {
 		648
 	}
 }
-draakwijk_eder_sea_road = {
-	tier = 1
-	spline_asset_id = 1
-	provinces = {
-		16
-		2131
-		2136
-		2142
-		2172
-		2145
-		2144
-		2143
-		2140
-		2139
-		2138
-		2137
-		2130
-		532
-	}
-}
+
 
 alpharel_liberfort_sea_road = {
 	tier = 1
@@ -184,4 +175,191 @@ loubois_lambert_sea_road = {
 		1193 2028 2027 2026 2025 2024 2023 976
 	}
 }
+
+aqueporta_drakwijk_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		731 2059 2152 2151 2150 2149 2148 2147 2146 2142 2136 2131 16
+	}
+}
+
+aqueporta_manse_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		731 2059 2152 2151 2150 2149 2148 2147 2146 2142 2136 2135 2134 2133 1137 1629 66
+	}
+}
+
+# aqueporta_dulwijk_sea_road = {
+# 	tier = 1
+# 	spline_asset_id = 1
+# 	provinces = {
+# 		731 2059 2152 2151 2150 2149 2148 2147 2146 2172 2141 2132 642
+# 	}
+# }
+
+aqueporta_buitenmaar_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		731 2059 2152 2151 2150 2149 2148 2147 2146 2172 2141 2132 648
+	}
+}
+
+aqueporta_eder_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		731 2059 2152 2151 2150 2149 2148 2147 2146 2145 2144 2143 2140 2139 2138 2137 2130 532
+	}
+}
+
+reggio_onda_aqueporta_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		18 2158 2157 2156 2154 2153 2152 2059 731
+	}
+}
+
+reggio_onda_eder_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		18 2158 2157 2156 2154 2153 2303 2151 2150 2149 2148 2147 2146 2145 2144 2143 2140 2139 2138 2137 2130 532
+	}
+}
+
+reggio_onda_buitenmaar_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		18 2158 2157 2156 2154 2153 2303 2151 2150 2149 2148 2147 2146 2172 2141 2132 648
+	}
+}
+
+reggio_onda_draakwijk_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		18 2158 2157 2156 2154 2153 2303 2151 2150 2149 2148 2147 2146 2142 2136 2131 16
+	}
+}
+
+reggio_onda_manse_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		18 2158 2157 2156 2154 2153 2303 2151 2150 2149 2148 2147 2146 2142 2136 2135 2134 2133 1137 1629 66
+	}
+}
+
+nessopoli_reggio_onda_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		1243 2081 2167 2166 2165 2164 2168 2169 2157 2158 18 
+	}
+}
+
+nessopoli_bestia_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		1243 2081 2167 2166 2165 2164 2168 2169 2157 2156 2154 2155 2058 713
+	}
+}
+
+bestia_reggio_onda_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		713 2058 2155 2154 2156 2157 2158 18
+	}
+}
+
+bestia_fortefolle_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		713 2058 2060 2063 2064 2065 1393
+	}
+}
+
+bestia_draakwijk_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		713 2058 2155 2154 2153 2303 2151 2150 2149 2148 2147 2146 2142 2136 2131 16
+	}
+}
+
+bestia_manse_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		713 2058 2155 2154 2153 2303 2151 2150 2149 2148 2147 2146 2142 2136 2135 2134 2133 1137 1629 66
+	}
+}
+
+bestia_buitenmaar_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		713 2058 2155 2154 2153 2303 2151 2150 2149 2148 2147 2146 2172 2141 2132 648
+	}
+}
+
+bestia_eder_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		713 2058 2155 2154 2153 2303 2151 2150 2149 2148 2147 2146 2145 2144 2143 2140 2139 2138 2137 2130 532
+	}
+}
+
+aqueporta_fortefolle_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		731 2059 2061 2062 2064 2065 1393
+	}
+}
+
+fortefolle_caporame_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		1393 2065 2066 2067 2072 1455
+	}
+}
+
+caporame_concordia_a_caldo_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		1455 2072 2073 2074 2075 2076 2077 1421
+	}
+}
+
+acquobella_caporame_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		1099 2068 2067 2072 1455
+	}
+}
+
+neuhafen_whitefort_sea_road = {
+	tier = 1
+	spline_asset_id = 1
+	provinces = {
+		263 2050 2049 2048 2047 2046 2045 2044 2043 2042 195
+	}
+}
+
+
+
 
